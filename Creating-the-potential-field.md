@@ -9,6 +9,7 @@ The scale is: 1px = 1cm, so to get values in meters, as the odometry uses, we ne
 1. set the VECTOR_FIELD_DISTANCE var in utility.h
    - This defines the resolution at which the vector field should be created. The value is the distance between each vector in px/cm. As the vector field will span double the size of the actual image, this means the vector fields will be image_size * 2 / VECTOR_FIELD_DISTANCE big. 
 2. call the constructor with the image you want to convert to a vector field
+   - Make SURE the scale of the image is **1px=1cm**
 3. call the createVectorFields method. This will take a long time, depending on the image size and the VECTOR_FIELD_RESOLUTION
 4. view the vector fields that were created by using the DrawDistanceMap and DrawForceMap methods
 5. save the vector fields to respective files
