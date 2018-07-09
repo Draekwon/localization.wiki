@@ -22,8 +22,10 @@ The force vector field is a bit more complicated than that and the reason why th
 - Then I iterate over the image and over every line segment
 - next I iterate over every line segment again to get the correct divisor term
 - now we can add the result of the calculation (reminder: paper p.5) to a weight-array.
+
 This above algorithm takes the longest because it contains 4 for-loops that iterate over a lot of points.
 To get the correct vectors and the lengths needed for this algorithm I used a OpenCV-LineIterator in the method _GetShortestVectorToLine_.
+
 - next I iterate again over the image and every line segment
 - this time we multiply the distance vector by the correct weight and add the result to the force vector field
 - we also save the distance vector to the distance vector field
