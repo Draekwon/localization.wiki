@@ -30,3 +30,13 @@ To get the correct vectors and the lengths needed for this algorithm I used a Op
 - this time we multiply the distance vector by the correct weight and add the result to the force vector field
 - we also save the distance vector to the distance vector field
 When all iterations are through, both the force vector field and the distance vector field are generated and ready to be viewed or saved.
+
+### Results
+
+Distance vector field
+
+![distance vector field](https://github.com/Draekwon/localization/blob/master/catkin_ws_user/src/local_localization/images/DistanceMap.png)
+
+force vector field
+
+![force vector field](https://github.com/Draekwon/localization/blob/master/catkin_ws_user/src/local_localization/images/ForceMap.png)
