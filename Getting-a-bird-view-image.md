@@ -7,7 +7,7 @@ Afterwards, the car should publish a proper image by itself.
 
 ## Simulator
 
-I used the [instructions here](https://github.com/AutoModelCar/seat_car_simulator) to get the simulator set up. The most important bit is the map used:
+I used the [instructions here](https://github.com/AutoModelCar/seat_car_simulator) to get the simulator set up. The most important bit is the map used, where the bottom right is (0,0), the x-axis is "up" and the y axis is "left":
 ![](https://github.com/AutoModelCar/seat_car_simulator/blob/master/road_description/urdf/roads/dae/png/Lab_map_600x400.png)
 
 Once this is set up correctly, we need to do a couple more things to get this working correctly.
