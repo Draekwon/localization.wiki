@@ -13,8 +13,8 @@ This is accomplished in 3 Parts:
 1. start the simulator with the correct map and camera orientation/position
    - ``` roslaunch seat_car_gazebo sim.launch ```
 2. undistort the camera image using the _fisheye_camera_matrix_ package
-   - ``` source localization/catkin_ws_user/devel/setup.bash ```
+   - ``` source [localization/catkin_ws_user/]devel/setup.bash ```
    - ``` roslaunch fisheye_camera_matrix undistorted_image_publisher.launch ```
 3. start the MATRIX localization
-   - ``` source localization/catkin_ws_user/devel/setup.bash ```
+   - ``` source [localization/catkin_ws_user/]devel/setup.bash ```
    - ``` rosrun local_localization local_localization_cameraOverlay ```
