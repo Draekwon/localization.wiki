@@ -42,3 +42,11 @@ oPosition.y += std::isinf(oForceVector.y) || std::isnan(oForceVector.y) ? 0 : oF
 ```
 
 The result is published as odometry.
+
+### The (optional) Overlay Publisher
+Optionally one can also publish an overlay where the current assumed position and the camera image is overlayed on the map. This can be enabled or disabled only in the constructor:
+```cpp
+CCameraOverlay(double fScaleFactor, bool bPublishOverlay = true)
+```
+The result looks like this:
+![](https://github.com/Draekwon/localization/blob/master/catkin_ws_user/src/local_localization/images/overlay_sample.png)
