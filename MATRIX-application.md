@@ -8,7 +8,7 @@ Here, the MATRIX-algorithm is applied.
 
 For the MATRIX-algorithm we need the difference of yaw and position. That is simply the difference between the old odometry and the current one. Which are both saved in class variables.
 
-Next we need to properly map the current undistorted image to the map. For this, the image needs to be scaled so that 1px on the image is 1cm, which is the same scale the map has. Afterwards we can create a transformation matrix that moves every image point to the appropriate position on the map. The `GetTransformationMatrix`-method does that:
+Next we need to properly map the current undistorted image to the map. For this, the image needs to be scaled so that 1px on the image is 1cm, which is the same scale the map has. Afterwards we can create a transformation matrix that moves every image point to the appropriate position on the map. The `GetTransformationMatrix`-method delivers this:
 ```cpp
 // turn the image points around the image center
 cv::Point2f oRotationCenter(nCamWidth / 2.0, nCamHeight / 2.0);
