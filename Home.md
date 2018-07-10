@@ -7,7 +7,9 @@ This is accomplished in 3 Parts:
 
 ## Short Instructions using the simulator
 
-
+0. build the package
+   - ``` cd localization/catkin_ws_user ```
+   - ``` catkin build ```
 1. start the simulator with the correct map and camera orientation/position
    - ``` roslaunch seat_car_gazebo sim.launch ```
 2. undistort the camera image using the _fisheye_camera_matrix_ package
