@@ -1,1 +1,1 @@
-[API](https://draekwon.github.io/localization/)
+**[API](https://draekwon.github.io/localization/)**
