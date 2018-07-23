@@ -11,7 +11,7 @@ For the MATRIX-algorithm we need the difference of yaw and position. That is sim
 Next we need to properly map the current undistorted image to the map. For this, the image needs to be scaled so that 1px on the image is 1cm, which is the same scale the map has. 
 ### Scaling
 To get the appropriate scaling factor, I looked at the distance between two white lines in the undistorted image and compared that to the distance on the map-image:
-[[/images/scaled.png]]
+[[/images/scale.png]]
 
 The _CameraOverlay_ class requires the scale factor: map_px/cam_px in its constructor:
 ```cpp
