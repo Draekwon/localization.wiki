@@ -23,11 +23,15 @@ In this file, look for the "top camera" entry. Here we need to change the "joint
 ```
 The first change is to move the origin to about 41cm above the car (0.0405 -> 0.405). The second change turns the camera top to bottom (-${PI/2} -> ${PI/2}).
 
-Now we need the undistorted camera image. For this I used the _fisheye_camera_matrix_ package included in this project.
+Now we need the undistorted camera image. For this I used the _fisheye_camera_matrix_ package included in this project. That package originates from [this project.](https://github.com/AutoModelCar/catkin_ws_user/tree/master/src) It basically lets the user decide when a single image is undistorted enough to be usable, saves the corresponding configuration and uses that configuration afterwards to undistort camera-images in real-time.
 
-This package gets rid of any distortion and creating a bird's eye perspective in one go by manually selecting parameters on a slider. You could do that yourself by executing the _calibrate_offline_manual.launch_ file or just by using [the one I created](https://github.com/Draekwon/localization/blob/master/catkin_ws_user/src/fisheye_camera_matrix/config/default.calib) and included in this project.
+### The fisheye_camera_matrix package
+To use the package you need to start the manual calibration by executing the _calibrate_offline_manual.launch_ file. This requires an image named _(200,200,0).jpg_ at _[catkin workspace]/../captures_ which will be the basis of the configuration file that will be created. The image name can be customized in the launchfile or by providing the _img_ argument. The image path can only be customized in the source code which obviously requires a rebuild of the package. Now you can move the provided sliders until the image looks as you want it to. On key press this configuration is saved to a default location/filename: _[catkin workspace]/src/test.calib_. The config file name, of course, can also be adjusted by either editing the launchfile or by providing the _calib_ argument on launch. 
 
-Next 2 Nodes need to be started: First the _camera_matrix_publisher_ and next the _undistorted_image_publisher_. I included the _camera_matrix_publisher_ in the launchfile _undistorted_image_publisher.launch_ so that only this one needs to be launched.
+Of course, instead of doing all of this you can also just use the config file I created: [CONFIG](https://github.com/Draekwon/localization/blob/master/catkin_ws_user/src/fisheye_camera_matrix/config/default.calib)
+
+For actually getting an undistorted image two nodes need to be running: First the _camera_matrix_publisher_ and next the _undistorted_image_publisher_. I included the _camera_matrix_publisher_ in the launchfile _undistorted_image_publisher.launch_ so that only this one needs to be launched.
+The _camera_matrix_publisher_ requires the previously created config-file, so be sure to either edit the launchfile or provide the proper _calib_ argument on launch.
 
 ### Result
 The result should look something like this:
