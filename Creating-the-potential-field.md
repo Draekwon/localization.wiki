@@ -1,6 +1,6 @@
 To create the potential field(s), first the scale and orientation must be clear.
 Here I used the orientation of the map the simulator uses:
-![](/images/Lab_map_600x400_coordinates.png)
+[[/images/Lab_map_600x400_coordinates.png]]
 
 This way, the x and y coordinates are in the same direction as those of the odometry of the simulator.
 The scale is: 1px = 1cm, so to get values in meters, as the odometry uses, we need to divide by 100.
@@ -35,8 +35,8 @@ When all iterations are through, both the force vector field and the distance ve
 
 Distance vector field
 
-![distance vector field](/images/DistanceField.png)
+[[/images/DistanceField.png|distance vector field]]
 
 force vector field
 
-![force vector field](/images/ForceField.png)
+[[/images/ForceField.png|force vector field]]
