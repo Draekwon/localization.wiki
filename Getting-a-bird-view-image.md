@@ -8,7 +8,7 @@ Afterwards, the car should publish a proper image by itself.
 ## Simulator
 
 I used the [instructions here](https://github.com/AutoModelCar/seat_car_simulator) to get the simulator set up. The most important bit is the map used, where the bottom right is (0,0), the x-axis is "up" and the y axis is "left":
-![](/images/original_coordinates.png)
+[[/images/original_coordinates.png]]
 
 Once this is set up correctly, we need to do a couple more things to get this working correctly.
 
@@ -32,4 +32,4 @@ Next 2 Nodes need to be started: First the _camera_matrix_publisher_ and next th
 ### Result
 The result should look something like this:
 
-![](/images/undistorted.png)
+[[/images/undistorted.png]]
