@@ -49,4 +49,4 @@ Optionally one can also publish an overlay where the current assumed position an
 CCameraOverlay(double fScaleFactor, bool bPublishOverlay = true)
 ```
 The result looks like this:
-![](https://github.com/Draekwon/localization/blob/master/catkin_ws_user/src/local_localization/images/overlay_sample.png)
+![](/images/overlay_sample.png)

@@ -8,7 +8,7 @@ Afterwards, the car should publish a proper image by itself.
 ## Simulator
 
 I used the [instructions here](https://github.com/AutoModelCar/seat_car_simulator) to get the simulator set up. The most important bit is the map used, where the bottom right is (0,0), the x-axis is "up" and the y axis is "left":
-![](https://github.com/AutoModelCar/seat_car_simulator/blob/master/road_description/urdf/roads/dae/png/Lab_map_600x400.png)
+![](/images/original_coordinates.png)
 
 Once this is set up correctly, we need to do a couple more things to get this working correctly.
 
@@ -21,7 +21,7 @@ In this file, look for the "top camera" entry. Here we need to change the "joint
     <origin xyz="0.019 0 0.405" rpy="0 ${PI/2} ${PI}"/>
   </joint>
 ```
-The first change is to move the origin to about 41cm above the car (0.0405 -> 0.405). The second change turns the camera top to bottom (-${PI/2} -> ${PI/2}). 
+The first change is to move the origin to about 41cm above the car (0.0405 -> 0.405). The second change turns the camera top to bottom (-${PI/2} -> ${PI/2}).
 
 Now we need the undistorted camera image. For this I used the _fisheye_camera_matrix_ package included in this project.
 
@@ -32,4 +32,4 @@ Next 2 Nodes need to be started: First the _camera_matrix_publisher_ and next th
 ### Result
 The result should look something like this:
 
-![](https://github.com/Draekwon/localization/blob/master/catkin_ws_user/src/local_localization/images/image.png)
+![](/images/undistorted.png)
