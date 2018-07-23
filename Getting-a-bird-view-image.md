@@ -12,7 +12,7 @@ I used the [instructions here](https://github.com/AutoModelCar/seat_car_simulato
 
 Once this is set up correctly, we need to do a couple more things to get this working correctly.
 
-First, we turn the top-camera around by 180° so that it views the floor. Also, we need the camera to be able to actually see something. For this the camera should just be raised above the car.
+First, we turn the top-camera around by 180° so that it views the floor instead of the ceiling. Also, we need the camera to be able to actually see something. For this the camera should just be raised above the car.
 For this, look for the file "_catkin_ws/src/seat_car_simulator/seat_car_description/urdf/include/sensors.xacro_".
 In this file, look for the "top camera" entry. Here we need to change the "joint_camera_board_to_top_camera" entry like this:
 ```xml
