@@ -5,6 +5,11 @@ for the real car one should probably use the [monocular undistortion here.](http
 Afterwards, the car should publish a proper image by itself.
 ^This needs to be tested yet.
 
+The following links may yield better results:
+https://docs.opencv.org/3.3.1/dd/d12/tutorial_omnidir_calib_main.html
+based on this paper:
+http://www.robots.ox.ac.uk/~cmei/articles/single_viewpoint_calib_mei_07.pdf
+
 ## Simulator
 
 I used the [instructions here](https://github.com/AutoModelCar/seat_car_simulator) to get the simulator set up. The most important bit is the map used, where the bottom right is (0,0), the x-axis is "up" and the y axis is "left":
