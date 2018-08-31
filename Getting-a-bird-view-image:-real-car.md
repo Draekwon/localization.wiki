@@ -7,6 +7,8 @@ Before getting into how the two approaches work, the clutter in the images can a
 
 [image]
 
+As you can see, the street is very visible and free of clutter. The drawers in the back will be removed by the perspective transformation, so they don't matter.
+
 ## The omnidirectional camera
 To calibrate an omnidirectional camera a special algorithm is necessary. Luckily OpenCV already provides such an algorithm: https://docs.opencv.org/3.3.1/dd/d12/tutorial_omnidir_calib_main.html
 
