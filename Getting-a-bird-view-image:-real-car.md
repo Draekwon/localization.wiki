@@ -5,7 +5,7 @@ For the real car I tried two approaches:
 ## Getting rid of the clutter
 Before getting into how the two approaches work, the clutter in the images can and should be removed. For this I converted the camera image into YUV color space and applied the ```inRange``` OpenCV-function. This removes clutter and ignores reflections on the street map.
 
-[image]
+[[/images/forward_unedited.png]]
 
 As you can see, the street is very visible and free of clutter. The drawers in the back will be removed by the perspective transformation, so they don't matter.
 
@@ -24,3 +24,13 @@ The results only have a very limited field of view and the aforementioned mirror
 Here I used the standard forward-facing camera installed to our autonomous model cars. Calibration can be accomplished using this: http://wiki.ros.org/camera_calibration/Tutorials/MonocularCalibration
 
 Now we only need to do the perspective transform. For this one should measure 4 points in front of the car, recognize them on the image for their pixel-coordinates and set the coordinates these points should have. These point-pairs are put into the OpenCV-function ```getPerspectiveTransform``` which returns a transformation matrix. This matrix along with the image is then put into the next OpenCV-function: ```warpPerspective```.
+
+The result is the following:
+
+This image:
+
+[[/images/forward_unedited_dotted.png]]
+
+transforms to this one:
+
+[[/images/forward_perspective_dotted.svg]]
