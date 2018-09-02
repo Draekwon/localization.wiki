@@ -33,4 +33,4 @@ This image:
 
 transforms to this one:
 
-[[/images/forward_perspective_dotted.svg]]
+[[/images/forward_perspective_dotted.png]]
